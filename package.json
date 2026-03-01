@@ -1,0 +1,20 @@
+{
+  "name": "pixel-art-studio",
+  "version": "1.0.0",
+  "description": "Convert images to colorful ANSI art in your terminal",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "bin": {
+    "pixelate": "index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "jimp": "^1.6.0"
+  }
+}
